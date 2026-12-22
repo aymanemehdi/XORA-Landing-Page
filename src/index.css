@@ -11,6 +11,14 @@
 
   body {
     @apply font-poppins text-[16px] tracking-[-0.03em] text-p5;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
   }
 
   a {
@@ -178,7 +186,7 @@
   /* END of Header */
   /* START of Hero */
   .hero-img_res {
-    @apply max-lg:-top-40 max-lg:left-[calc(50%-280px)] max-lg:w-[1160px] max-md:bottom-[-590px] max-md:left-[calc(50%-390px)] max-md:top-auto;
+    @apply max-lg:-top-40 max-lg:left-[calc(50%-280px)] max-lg:w-[1160px] max-md:bottom-[-590px] max-md:left-[calc(50%-390px)] max-md:top-auto max-md:w-[780px] max-sm:w-[620px] max-sm:left-[calc(50%-310px)];
   }
 
   /* END of Hero */
